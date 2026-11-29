@@ -1,6 +1,6 @@
 {
-  "version": "5.0.25",
-  "schema_version": 56,
-  "package_source": "8b13ea61a77aa21a1c638d8afb205d4483596fc3",
-  "release_url": "https://github.com/qoopia/qoopia-downloads/releases/tag/v5.0.25"
+  "version": "6.0.0",
+  "schema_version": 601,
+  "package_source": "e554faf14dcdadc1eec698f3b32107e1d5ed4fed",
+  "release_url": "https://github.com/qoopia/qoopia-downloads/releases/tag/v6.0.0"
 }
